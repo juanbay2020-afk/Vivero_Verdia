@@ -1,7 +1,6 @@
 let carrito = JSON.parse(localStorage.getItem('carritoVerdia')) || [];
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Ahora busca el ID específico, ignorando la página de cuidados
     if (document.getElementById('contenedor-plantas')) {
         cargarProductosDesdeJSON();
     } else {
@@ -25,7 +24,6 @@ async function cargarProductosDesdeJSON() {
         const respuesta = await fetch(rutaJSON);
         const productos = await respuesta.json();
         
-        // Apuntamos al ID
         const contenedor = document.getElementById('contenedor-plantas');
         contenedor.innerHTML = '';
         
@@ -52,7 +50,7 @@ async function cargarProductosDesdeJSON() {
         Swal.fire({
             icon: 'error',
             title: 'Error',
-            text: 'Hubo un problema al cargar el catálogo. Asegurate de estar usando Live Server.'
+            text: 'Hubo un problema al cargar el catálogo.'
         });
     }
 }
