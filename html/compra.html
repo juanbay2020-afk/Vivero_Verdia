@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra - Verdia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body class="fondo-gris">
+
+    <div class="pantalla-pago">
+
+        <div class="columna-izquierda">
+            
+            <h2 class="titulo-elegante">DATOS DE CONTACTO</h2>
+            <input class="caja" type="email" placeholder="E-mail">
+            <div class="caja-checkbox">
+                <input type="checkbox" id="ofertas" checked>
+                <label for="ofertas">Quiero recibir ofertas y novedades por e-mail</label>
+            </div>
+
+            <h2 class="titulo-elegante">ENTREGA</h2>
+            <div class="fila-caja">
+                <input class="caja" type="text" placeholder="Nombre completo">
+                <input class="caja" type="text" placeholder="Dirección de entrega (Calle y altura)">
+                <input class="caja" type="text" placeholder="Código Postal">
+            </div>
+
+            <h2 class="titulo-elegante">DATOS BANCARIOS</h2>
+            <div class="fila-caja">
+                <input class="caja" type="text" placeholder="Número de Tarjeta o CBU">
+                <input class="caja" type="text" placeholder="Nombre del titular">
+            </div>
+            <div class="fila-caja">
+                <input class="caja" type="text" placeholder="Vencimiento (MM/AA)">
+                <input class="caja" type="text" placeholder="Código de seguridad">
+            </div>
+
+            <button class="boton-negro">CONTINUAR</button>
+            <a href="catalogo.html" style="display: block; margin-top: 20px; color: gray; text-decoration: none;">← Volver</a>
+
+        </div>
+
+        <div class="columna-derecha">
+            
+            <div id="lista-checkout">
+            </div>
+
+            <div class="linea-gris"></div>
+
+            <div class="fila-precios">
+                <p>Subtotal</p>
+                <p id="subtotal-checkout">$0.00</p>
+            </div>
+            
+            <div class="fila-precios">
+                <p class="total-gigante">Total</p>
+                <p class="total-gigante" id="total-checkout">$0.00</p>
+            </div>
+
+            <button class="boton-gris">🏷️ Agregar cupón de descuento</button>
+
+        </div>
+
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+ 

@@ -1,0 +1,6 @@
+[
+    { "titulo": "Monstera deliciosa", "precio": 17.00, "imagen": "Monstera.jpg" },
+    { "titulo": "Sansevieria", "precio": 10.00, "imagen": "sansevieria.jpg" },
+    { "titulo": "Zamioculcas", "precio": 12.00, "imagen": "zamioculcas.webp" },
+    { "titulo": "Apidistra", "precio": 13.00, "imagen": "apidistra.jpg" }
+]
